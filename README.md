@@ -2,7 +2,7 @@
 
 ## stable versions
 
-**host: 1.0.9272**
+**host: 1.0.9273**
 
 | module | version |
 | ------ | :-----: |
