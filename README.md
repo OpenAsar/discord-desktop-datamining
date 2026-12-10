@@ -2,7 +2,7 @@
 
 ## canary versions
 
-**host: 1.0.1416**
+**host: 1.0.1418**
 
 | module | version |
 | ------ | :-----: |
@@ -24,7 +24,7 @@
 | rpc | 1 |
 | spellcheck | 1 |
 | sysimg | 1 |
-| utils | 1 |
+| utils | 3 |
 | voice | 1 |
 | zstd | 1 |
 
