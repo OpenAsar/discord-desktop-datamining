@@ -2,7 +2,7 @@
 
 ## ptb versions
 
-**host: 1.0.1240**
+**host: 1.0.1241**
 
 | module | version |
 | ------ | :-----: |
