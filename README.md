@@ -2,7 +2,7 @@
 
 ## canary versions
 
-**host: 1.0.1444**
+**host: 1.0.1445**
 
 | module | version |
 | ------ | :-----: |
