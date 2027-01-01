@@ -8,7 +8,7 @@
 | ------ | :-----: |
 | clips | 1 |
 | cloudsync | 1 |
-| desktop_core | 4 |
+| desktop_core | 5 |
 | desktop_overlay | 1 |
 | dispatch | 1 |
 | erlpack | 1 |
@@ -25,7 +25,7 @@
 | spellcheck | 1 |
 | sysimg | 1 |
 | utils | 7 |
-| voice | 1 |
+| voice | 2 |
 | zstd | 1 |
 
 ## branches
