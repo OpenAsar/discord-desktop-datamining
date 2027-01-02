@@ -429,6 +429,7 @@ features.declareSupported('krisp_native_error');
 features.declareSupported('udp_endpoint_update');
 features.declareSupported('activity_capture');
 features.declareSupported('secure_frames_execute_callback');
+features.declareSupported('microphone_stream');
 if (VoiceEngine.isSpatialAudioEnabled()) {
     features.declareSupported('spatial_audio');
 }
